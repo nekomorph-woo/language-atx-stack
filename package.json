@@ -1,0 +1,46 @@
+{
+  "name": "language-atx-stack",
+  "main": "./lib/language-atx-stack",
+  "version": "0.1.0",
+  "description": "Personal Pulsar language highlighting stack for Java, Kotlin, Python, JavaScript, TypeScript, CSS, HTML, Rust, and Dart",
+  "keywords": [
+    "pulsar",
+    "atom",
+    "language",
+    "grammar",
+    "syntax",
+    "highlighting",
+    "tree-sitter",
+    "textmate",
+    "java",
+    "kotlin",
+    "python",
+    "javascript",
+    "typescript",
+    "css",
+    "html",
+    "rust",
+    "dart"
+  ],
+  "activationCommands": {
+    "atom-workspace": [
+      "language-atx-stack:show-supported-languages"
+    ]
+  },
+  "keymaps": [
+    "keymaps/language-atx-stack.json"
+  ],
+  "menus": [
+    "menus/language-atx-stack.json"
+  ],
+  "styles": [
+    "styles/language-atx-stack.less"
+  ],
+  "repository": "https://github.com/nekomorph-woo/language-atx-stack",
+  "license": "MIT",
+  "engines": {
+    "atom": ">=1.0.0 <2.0.0"
+  },
+  "dependencies": {
+  }
+}

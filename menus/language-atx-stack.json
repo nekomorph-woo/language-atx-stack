@@ -1,0 +1,26 @@
+{
+  "context-menu": {
+    "atom-text-editor": [
+      {
+        "label": "Show ATX Stack Languages",
+        "command": "language-atx-stack:show-supported-languages"
+      }
+    ]
+  },
+  "menu": [
+    {
+      "label": "Packages",
+      "submenu": [
+        {
+          "label": "language-atx-stack",
+          "submenu": [
+            {
+              "label": "Show Supported Languages",
+              "command": "language-atx-stack:show-supported-languages"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
